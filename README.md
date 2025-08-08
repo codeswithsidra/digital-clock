@@ -38,17 +38,11 @@ digital-clock/
 
 ---
 
-## 🚀 How to Use
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/codeswithsidra/digital-clock
-Open index.html in your browser.
-
-
-
 ## 📜 License
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 💌 Author
 Made with ❤️ by Sidra Bibi
+
+
 GitHub: https://github.com/codeswithsidra
